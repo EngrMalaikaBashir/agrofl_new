@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "979386119163",
+    "firebase_url": "https://agriapp-1234-default-rtdb.firebaseio.com",
+    "project_id": "agriapp-1234",
+    "storage_bucket": "agriapp-1234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979386119163:android:d93afc72b144469a37915e",
+        "android_client_info": {
+          "package_name": "com.agrofl.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASsf_qAapJ3A8qadFeoWJXGAs6mYuKIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
